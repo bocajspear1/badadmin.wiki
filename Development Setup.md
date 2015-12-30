@@ -29,5 +29,5 @@ cd badadmin/vagrant
 3. Run `vagrant up` in the directory.
 4. Once Vagrant has completed, run `vagrant ssh` to access the virtual machine.
 5. In the virtual machine, BadAdmin files will accessible in the `/badadmin` directory.
-6. In the virtual machine. Install **nosetests** for all available Python versions. Instructions can be found here: https://nose.readthedocs.org/en/latest/
+6. In the virtual machine, nosetests should already be installed. If not, install **nosetests** for all available Python versions. Instructions can be found here: https://nose.readthedocs.org/en/latest/
 7. The virtual machines should have commands for running nosetests, called `nosetests2`, `nosetest3` and `nosetests_both`, availability based on Python version support.

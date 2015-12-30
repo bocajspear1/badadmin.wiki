@@ -18,13 +18,14 @@ First, you should get an idea of the module base class. It's documentation is av
 ### Base Class Basics
 
 As mentioned before, all modules must inherit from the module base class, called `module_base` located in the `modules/base.py` file. Since all modules are in the modules/MODULE_NAME folder, they can import the base class as follows:
-```
+
+```python
 from ..base import module_base
 ```
 
 A module class will be created similar to as follows:
 
-```
+```python
 class example_module(module_base):
 	
 	def __init__(self):
@@ -37,13 +38,12 @@ The base module class is abstract, and the following methods must be implemented
 * **author** - Return the name of the module
 * **description** - Return a short description of the module and what it does
 * **run** - This method is executed when the module is run. We will get into more detail later in its own section.
-* **test_run** - This method is called during testing. UNSTABLE, MAY BE DEPRECIATED.
 
 ## Building the Module
 
 ### Vulnerabilities
 
-A module must be populated with vulnerabilties. This is done with the `new_vulnerability` and `add_vulnerability` methods.  See their detailed parameters and returns in the module base class documentation here: LINK.
+A module must be populated with vulnerabilties. A vulnerability object is used to represent a posible vulnerability that can be installed. These objects do not actually do the work if makeing changes, that is left to the `run` method. This is done with the `new_vulnerability` and `add_vulnerability` methods.  See their detailed parameters and returns in the module base class documentation here: LINK.
 
 
 Usually, adding vulnerabilities is done during the `__init__` function.
@@ -76,5 +76,6 @@ Now the vulnerability is added to a list of possible vulnerabilties the module w
 
 
 
-
 ### run Method
+
+The run method is where the vulnerabilities are actually executed.
