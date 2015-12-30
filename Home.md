@@ -4,9 +4,9 @@ Welcome to the BadAdmin wiki!
 
 Looking to use BadAdmin? A getting started guide is available here: [Getting Started].
 
-* [Getting Started]
+* [[Getting Started]]
 
 # Development
 
-* [Development Setup]
-* [Creating Modules]
+* [[Development Setup]]
+* [[Creating Modules]]
