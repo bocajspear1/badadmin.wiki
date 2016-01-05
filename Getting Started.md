@@ -32,7 +32,7 @@ If you want the latest code, you can also clone the repo:
 For example:
 
 ```
-git https://github.com/bocajspear1/badadmin.git
+git clone https://github.com/bocajspear1/badadmin.git
 ```
 
 ### Running the interface
@@ -45,3 +45,11 @@ sudo python badadmin.py
 ```
 
 ### Using the Interface
+
+NOTE: The interface has help functionality available with the `help` command.
+
+For a quick run, you can either add indivdual modules using the `module add` command, or add random modules using the `module random` command.
+
+Once you are satisfied with the module selection, use the `run` command to execute the modules.
+
+For full effect, restart the system after the modules have finished running. (Use `exit` or `quit` to exit BadAdmin)

@@ -17,7 +17,7 @@ First, you should get an idea of the module base class. It's documentation is av
 
 ### Base Class Basics
 
-As mentioned before, all modules must inherit from the module base class, called `module_base` located in the `modules/base.py` file. Since all modules are in the modules/MODULE_NAME folder, they can import the base class as follows:
+As mentioned before, all modules must inherit from the module base class, called `module_base` located in the `modules/base.py` file. Since all modules are in the `modules/MODULE_NAME` folder, they can import the base class as follows:
 
 ```python
 from ..base import module_base
@@ -78,4 +78,21 @@ Now the vulnerability is added to a list of possible vulnerabilties the module w
 
 ### run Method
 
-The run method is where the vulnerabilities are actually executed.
+The run method is where the vulnerabilities are actually executed. When the module executed, this is the function that BadAdmin will run. 
+
+In this method, you will usually have a branch structure to run only the vulnerabilities that have been chosen. The list of chosen vulnerabilities can be retrieved from `self.get_running_vulns()`. 
+
+Example:
+```python
+  ...
+  for vuln in self.get_running_vulns():
+      vuln_name = vuln.name()
+
+      if vuln_name == 'VULN1':
+          ...<CODE TO MAKE VULN1>...
+      elif vuln_name = 'VULN2':
+          ...<CODE TO MAKE VULN2>...
+  ...
+```
+
+It is recommend to put each vulnerability into its own method.
